@@ -17,7 +17,7 @@ export SUDO_EDITOR="$EDITOR"
 export VISUAL="$EDITOR"
 
 # Bat: user preference over Omarchy's BAT_THEME=ansi
-export BAT_THEME="catppuccin frappe"
+export BAT_THEME="Catppuccin-frappe"
 
 # eza config location (was a stale macOS path)
 export EZA_CONFIG_DIR="$HOME/.config/eza/"
